@@ -1,8 +1,8 @@
 {
-  "version": "0.1.75",
-  "buildDate": "2026-11-24T22:14:30Z",
-  "sha8": "dd8cdc23",
+  "version": "0.1.76",
+  "buildDate": "2026-12-01T01:03:35Z",
+  "sha8": "806773b6",
   "hashes": {
-    "x86_64-linux": "sha256-Yhx4pbVd/Kp+1m/ht/L8aZAVdGdWH8Fs/PR1QzkT4JQ="
+    "x86_64-linux": "sha256-8TzMDiLZKYP1+/VYNgzSE82GKWlPAFZaoJ4oHQPwWKA="
   }
 }
